@@ -1,4 +1,4 @@
-Rest API:
+**# NoteApp** Rest API to implement NoteApp.
 <table>
   <tr>
     <th>REQUEST TYPE</th>

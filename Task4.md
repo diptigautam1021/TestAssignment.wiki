@@ -6,18 +6,18 @@ Rest API:
     <th>Country</th>
   </tr>
   <tr>
-    <td>Alfreds Futterkiste</td>
-    <td>Maria Anders</td>
-    <td>Germany</td>
+    <td>GET</td>
+    <td>http://feefoo.com/noteapp/getNoteByUserID</td>
+    <td>xyz</td>
   </tr>
   <tr>
-    <td>Centro comercial Moctezuma</td>
-    <td>Francisco Chang</td>
+    <td>POST</td>
+    <td>http://feefoo.com/noteapp/saveNoteByUserID</td>
     <td>Mexico</td>
   </tr>
   <tr>
-    <td>Ernst Handel</td>
-    <td>Roland Mendel</td>
+    <td>DELETE</td>
+    <td>http://feefoo.com/noteapp/deleteNoteByUserID</td>
     <td>Austria</td>
   </tr>
   <tr>

@@ -11,12 +11,24 @@ UI Solution Consist of:
 * Tool sets
 * Application Programming Interfaces (API)
 * Server 
+Features:
+* compatibility for almost all the browsers.
+* customizable as per the designs of your project.
+* Cost Effective.
+* UserFriendly.
+
 
 Question3 : what as considered when deciding on a storage component?
-Ans       : Basic authentication HTTP protocol . And session will be managed via Spring Boot Framework.
+Ans       : While deciding the storage component key factors are security, scalability, and cost.
 
-Question4 : what as considered when deciding on a storage component?
-Ans       : Basic authentication HTTP protocol . And session will be managed via Spring Boot Framework.
+Question4 : how might the capability for a user to share a note publicly affect the design?
+Ans       : If User shares the Note Publicly then other user's will be aware of the information need to shared publicly. 
+            But to give the user permission to share note publicly we can assign role and allow user to share the information to the assign role based 
+            user rather than sharing it to everyone. This functionality will increase the efforts to design the implementation.
+            Because if we make the Note public the we can list the notes despite of user But it will display lot more data .then we have implement paging 
+            logic to handle thousands of note lines . This will change the design pattern and efforts to implement it. 
 
 Question5 : what additional capabilities would be useful, and how would these affect the design
-Ans       : Basic authentication HTTP protocol . And session will be managed via Spring Boot Framework.
+Ans       : Additional capabilities . 
+            * Paging to display 'n' numbers of lines.
+            * Roles so that user can share the notes with specific user's having same role Roles and allow them to delete the notes if necessary.

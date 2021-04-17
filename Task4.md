@@ -21,10 +21,7 @@ Rest API:
   </tr>
   <tr>
     <td>DELETE</td>
-    <td>http://feefoo.com/noteapp/deleteNoteByUserID</td>
-    <td><ul>
-  <li>UserID</li>
-  <li>activeFlag</li>
-</ul></td>
+    <td>http://feefoo.com/noteapp/deleteNoteByUserID?UserID=12345</td>
+    <td></td>
   </tr>
 </table>

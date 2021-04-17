@@ -7,11 +7,8 @@ Rest API:
   </tr>
   <tr>
     <td>GET</td>
-    <td>http://feefoo.com/noteapp/getNoteByUserID</td>
-    <td><ul>
-  <li>UserID</li>
-  <li>activeFlag</li>
-</ul></td>
+    <td>http://feefoo.com/noteapp/getNoteByUserID?UserID=12345&activeFlag=Y</td>
+    <td></td>
   </tr>
   <tr>
     <td>POST</td>
@@ -19,6 +16,7 @@ Rest API:
     <td><ul>
   <li>UserID</li>
   <li>activeFlag</li>
+  <li>noteText</li>
 </ul></td>
   </tr>
   <tr>

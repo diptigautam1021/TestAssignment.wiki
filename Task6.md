@@ -30,5 +30,6 @@ Ans       : If User shares the Note Publicly then other user's will be aware of 
 
 Question5 : what additional capabilities would be useful, and how would these affect the design
 Ans       : Additional capabilities . 
-            * Paging to display 'n' numbers of lines.
-            * Roles so that user can share the notes with specific user's having same role Roles and allow them to delete the notes if necessary.
+            * Paging to display 'n' numbers of lines. It will change the front view.
+            * Roles so that user can share the notes with specific user's having same role Roles and allow them to delete the notes if necessary.It will 
+             add extra logic to the application

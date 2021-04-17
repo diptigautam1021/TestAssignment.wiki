@@ -1,8 +1,8 @@
 Rest API:
 <table>
   <tr>
-    <th>Company</th>
-    <th>Contact</th>
+    <th>REQUEST TYPE</th>
+    <th>URL</th>
     <th>Country</th>
   </tr>
   <tr>

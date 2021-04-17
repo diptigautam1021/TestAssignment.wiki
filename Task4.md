@@ -9,34 +9,24 @@ Rest API:
     <td>GET</td>
     <td>http://feefoo.com/noteapp/getNoteByUserID</td>
     <td><ul>
-  <li>Coffee</li>
-  <li>Tea</li>
-  <li>Milk</li>
+  <li>UserID</li>
+  <li>activeFlag</li>
 </ul></td>
   </tr>
   <tr>
     <td>POST</td>
     <td>http://feefoo.com/noteapp/saveNoteByUserID</td>
-    <td>Mexico</td>
+    <td><ul>
+  <li>UserID</li>
+  <li>activeFlag</li>
+</ul></td>
   </tr>
   <tr>
     <td>DELETE</td>
     <td>http://feefoo.com/noteapp/deleteNoteByUserID</td>
-    <td>Austria</td>
-  </tr>
-  <tr>
-    <td>Island Trading</td>
-    <td>Helen Bennett</td>
-    <td>UK</td>
-  </tr>
-  <tr>
-    <td>Laughing Bacchus Winecellars</td>
-    <td>Yoshi Tannamuri</td>
-    <td>Canada</td>
-  </tr>
-  <tr>
-    <td>Magazzini Alimentari Riuniti</td>
-    <td>Giovanni Rovelli</td>
-    <td>Italy</td>
+    <td><ul>
+  <li>UserID</li>
+  <li>activeFlag</li>
+</ul></td>
   </tr>
 </table>

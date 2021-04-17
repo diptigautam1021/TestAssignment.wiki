@@ -3,7 +3,13 @@ Rest API:
   <tr>
     <th>REQUEST TYPE</th>
     <th>URL</th>
-    <th>Country</th>
+    <th>
+<ul>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ul>
+   </th>
   </tr>
   <tr>
     <td>GET</td>

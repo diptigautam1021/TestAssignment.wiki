@@ -3,18 +3,16 @@ Rest API:
   <tr>
     <th>REQUEST TYPE</th>
     <th>URL</th>
-    <th>
-<ul>
-  <li>Coffee</li>
-  <li>Tea</li>
-  <li>Milk</li>
-</ul>
-   </th>
+    <th>Request Param</th>
   </tr>
   <tr>
     <td>GET</td>
     <td>http://feefoo.com/noteapp/getNoteByUserID</td>
-    <td>xyz</td>
+    <td><ul>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ul></td>
   </tr>
   <tr>
     <td>POST</td>
